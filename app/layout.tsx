@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
-import { Inter, Roboto_Mono, Sacramento } from "next/font/google";
+import { Inter, Roboto_Mono } from "next/font/google";
 import "./globals.css";
 import { Toaster } from "@/components/ui/sonner";
-import Navbar from "@/components/Navbar/Navbar";
-import Footer from "@/components/Footer/Footer";
+import { CookieConsentBanner } from "@/components/CookieConsent/CookieConsentBanner";
 
 // Import and configure fonts
 const inter = Inter({
@@ -68,10 +67,9 @@ export default function RootLayout({
     <html className="scroll-smooth" lang="en">
       <body className={`${inter.variable} ${robotoMono.variable} antialiased`}>
         <div>
-          {/* <Navbar /> */}
           {children}
-          {/* <Footer /> */}
         </div>
+        <CookieConsentBanner />
         <Toaster position="top-center" />
       </body>
     </html>

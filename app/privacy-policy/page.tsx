@@ -8,7 +8,7 @@ const page = () => {
         <div className="space-y-2">
           <h1 className="text-center text-xl md:text-2xl">Privacy Policy</h1>
           <p className="text-center">
-            <strong>Last Updated: May 03, 2024</strong>
+            <strong>Last Updated: March 2026</strong>
           </p>
         </div>
         <p>
@@ -18,15 +18,15 @@ const page = () => {
           "Site"), services, software, mobile applications, content, and all
           other products and services (all of the foregoing collectively, the
           "Services") owned, controlled or offered, directly or indirectly, by
-          Meetmemo.ai Corp. (together with its subsidiaries and affiliates,
-          "Meetmemo.ai", "we," "our" or "us"). Meetmemo.ai believes that the
+          MiraiTech BV (together with its subsidiaries and affiliates,
+          "MiraiTech", "we," "our" or "us"). MiraiTech BV is a company
+          established in Belgium. MiraiTech believes that the
           privacy of its users is paramount and strives to use Personal
           Information (as defined below) only in ways outlined in this Privacy
           Policy. The Privacy Policy is incorporated by reference into our Terms
           of Service, currently available at
-          https://Meetmemo.ai/terms-of-service.pdf (the "Terms of Service") and
-          our Data Processing Terms available at
-          https://Meetmemo.ai/data_processing_terms.pdf. Any terms used herein
+          our terms of service and data processing terms as made available on the
+          Site (the "Terms of Service"). Any terms used herein
           and not defined will have the meanings given to them in the Terms of
           Service as the context requires. By using the Services, you hereby
           warrant and represent that you have read, understand and agree to this
@@ -193,7 +193,7 @@ const page = () => {
             bulletin board tools to users and the ability to create an "avatar"
             or other customized profile and Account information. Information
             that you provide through the use of these tools will be available to
-            the public generally. Meetmemo.ai has no obligation to keep private
+            the public generally. MiraiTech has no obligation to keep private
             any information that you disclose to other users or the public using
             these functions. You should exercise caution when deciding to
             disclose Personal Information through the use of these tools or
@@ -325,10 +325,10 @@ const page = () => {
             work with the people who run or promote them. The terms and
             conditions of use and privacy policies for any website controlled,
             owned, or run by a third party tell you how to use that website. You
-            use these websites run by other people at your own risk. Meetmemo.ai
+            use these websites run by other people at your own risk. MiraiTech
             makes it clear that it is not responsible for anything that happens
             because you use or look at websites or other content linked from the
-            Services. You agree to not hold Meetmemo.ai responsible for anything
+            Services. You agree to not hold MiraiTech responsible for anything
             that might happen if you click on a link on the Services.
           </p>
         </section>
@@ -337,12 +337,12 @@ const page = () => {
           <h2 className="font-semibold text-lg">Security</h2>
           <p>
             We understand the importance of privacy and security of Personal
-            Information to our users and have made them a priority. Meetmemo.ai
+            Information to our users and have made them a priority. MiraiTech
             uses a variety of industry-standard security technologies and
             procedures to help protect Personal Information about you from
-            unauthorized access, use, or disclosure and trains Meetmemo.ai
+            unauthorized access, use, or disclosure and trains MiraiTech
             employees on privacy and security issues. You can read more details
-            about Meetmemo.ai security at https://Meetmemo.ai/security.
+            about our security practices by contacting us at the details below.
           </p>
         </section>
 
@@ -365,30 +365,30 @@ const page = () => {
             We keep your data on your behalf and for your benefit. You can
             correct or terminate and delete your Account information by
             following the instructions on the Services or by email at
-            security@Meetmemo.ai, which you may also access for further
+            privacy@miraitech.com, which you may also access for further
             assistance and questions regarding the Privacy Policy or for a copy
             of your Account data. If you cancel your Account or request us to
-            delete your information, Meetmemo.ai will limit its access to
+            delete your information, MiraiTech will limit its access to
             Personal Information to perform what is requested by you and will
-            delete information accessible to Meetmemo.ai within seven business
+            delete information accessible to MiraiTech within seven business
             days.
           </p>
 
           <p>
-            For certain of its services, Meetmemo.ai may employ Artificial
+            For certain of its services, MiraiTech may employ Artificial
             Intelligence (AI) or other similar technologies, which may include
-            the processing of user data. Meetmemo.ai will take reasonable means
-            to preserve the privacy and security of such data, but Meetmemo.ai
+            the processing of user data. MiraiTech will take reasonable means
+            to preserve the privacy and security of such data, but MiraiTech
             is not liable for any loss or harm resulting from the user's use of
-            AI or similar technologies. By utilizing Meetmemo.ai' services, the
+            AI or similar technologies. By utilizing our services, the
             user understands and accepts the risks involved with the use of AI
-            or similar technologies and agrees to indemnify and hold Meetmemo.ai
+            or similar technologies and agrees to indemnify and hold MiraiTech
             harmless for any claims, damages, or losses resulting from such
             usage.
           </p>
 
           <p>
-            In addition, Meetmemo.ai provides private cloud services to satisfy
+            In addition, MiraiTech provides private cloud services to satisfy
             the demands of consumers or businesses who want their customer data
             to be strictly isolated. Private cloud customers have greater
             control over their underlying infrastructure, allowing them to
@@ -406,17 +406,25 @@ const page = () => {
           <p>
             We take steps to help ensure that you are able to exercise your
             rights regarding Personal Information about you in accordance with
-            applicable law. If you would like to access, review, erase, withdraw
-            your consent, or object to, or restrict the processing of Personal
-            Data we collect about you, you may submit a request to
-            security@Meetmemo.ai. We will promptly review all such requests in
-            accordance with applicable laws. Depending on where you live, you
-            may also have a right to lodge a complaint with a supervisory
-            authority or other regulatory agency if you believe that we have
-            violated any of the rights concerning Personal Information about
-            you. We encourage you to first reach out to us at
-            support@Meetmemo.ai, so we have an opportunity to address your
-            concerns directly before you do so.
+            applicable law (including the GDPR where applicable). If you would
+            like to access, review, erase, withdraw your consent, or object to,
+            or restrict the processing of Personal Data we collect about you,
+            you may submit a request to privacy@miraitech.com or to our Data
+            Protection Officer at dpo@miraitech.com. We will promptly review
+            all such requests in accordance with applicable laws.
+          </p>
+          <p>
+            <strong>Right to lodge a complaint:</strong> If you are in the
+            European Economic Area, you have the right to lodge a complaint
+            with a supervisory authority, in particular in the Member State of
+            your residence, place of work, or place of the alleged infringement.
+            Our lead supervisory authority is the Belgian Data Protection
+            Authority (Gegevensbeschermingsautoriteit / Autorité de protection
+            des données — APD-GBA). You can find their contact details at
+            https://www.gegevensbeschermingsautoriteit.be. We encourage you to
+            contact us first at privacy@miraitech.com or dpo@miraitech.com so
+            we have an opportunity to address your concerns before you lodge a
+            complaint.
           </p>
         </section>
 
@@ -518,10 +526,10 @@ const page = () => {
           <ul className="list-disc pl-4">
             <li>
               our "live chat" function, or, alternatively, at
-              https://app.Meetmemo.ai/settings or
+              your account settings on the Site, or
             </li>
             <li>
-              via email at support@Meetmemo.ai with a subject line of "Personal
+              via email at privacy@miraitech.com with a subject line of "Personal
               Information Request".
             </li>
           </ul>
@@ -587,28 +595,30 @@ const page = () => {
             International Transfers of Personal Information
           </h2>
           <p>
-            Meetmemo.ai is based in the United States. As a result, Personal
-            Information that we collect in and through the Services and on the
-            Site may be transferred to our U.S. offices. In addition, we may
+            MiraiTech BV is established in Belgium. Personal Information that we
+            collect in and through the Services and on the Site may be
+            processed within the European Economic Area (EEA). Where we use
+            service providers outside the EEA, we ensure appropriate
+            safeguards (such as Standard Contractual Clauses) are in place. In addition, we may
             work with third- party service providers in the U.S. and in other
             countries to support our business activities. Thus, Personal
             Information may be transferred to, stored on servers in, and
             accessed from the United States and countries other than the country
-            in which the Personal Information was initially collected. In all
-            such instances, we use, transfer, and disclose Personal Information
-            solely for the purposes described in this Privacy Notice and in
-            compliance with applicable laws.
+            in which the Personal Information was initially collected. In all such instances, we use, transfer, and disclose Personal
+            Information solely for the purposes described in this Privacy
+            Policy and in compliance with applicable laws, including the EU
+            General Data Protection Regulation (GDPR) where applicable.
           </p>
 
           <h3 className="font-medium">Accountability for Onward Transfer:</h3>
           <p>
             <strong>Transfer to Third-Party Controllers:</strong> When
             transferring personal information to a third party acting as a
-            controller, Meetmemo.ai may enter into a contractual agreement that
+            controller, MiraiTech may enter into a contractual agreement that
             ensures the data may only be processed for limited and specified
             purposes consistent with individual consent. The contract may
             stipulate that the recipient will provide a level of protection
-            consistent with Meetmemo.ai' spolicies and may notify Meetmemo.ai if
+            consistent with our policies and may notify MiraiTech if
             it determines it can no longer meet this obligation. Upon such
             determination, the third- party controller may cease processing or
             take other reasonable and appropriate steps to remediate.
@@ -616,12 +626,12 @@ const page = () => {
 
           <p>
             <strong>Transfer to Third-Party Agents:</strong> When transferring
-            personal data to a third party acting as an agent, Meetmemo.ai may:
+            personal data to a third party acting as an agent, MiraiTech may:
             (i) transfer such data only for limited and specified purposes; (ii)
             ensure the agent is obliged to provide at least a comparable level
             of privacy protection; (iii) take reasonable steps to ensure
-            effective processing consistent with Meetmemo.ai' obligations; (iv)
-            request the agent to notify Meetmemo.ai if it determines it cannot
+            effective processing consistent with our obligations; (iv)
+            request the agent to notify MiraiTech if it determines it cannot
             provide the same level of protection; (v) upon notice, take
             reasonable steps to stop and remediate unauthorized processing; and
             (vi) provide relevant privacy provisions of its contract with the
@@ -630,7 +640,7 @@ const page = () => {
 
           <h3 className="font-medium">Choice:</h3>
           <p>
-            <strong>Opt-Out Mechanism:</strong> Meetmemo.ai may offer
+            <strong>Opt-Out Mechanism:</strong> MiraiTech may offer
             individuals the opportunity to choose (opt out) whether their
             personal information is to be disclosed to a third party or used for
             a purpose materially different from the purpose(s) for which it was
@@ -642,16 +652,16 @@ const page = () => {
           <p>
             <strong>Exceptions:</strong> Choice may not be required when
             disclosure is made to a third party acting as an agent under the
-            instructions of Meetmemo.ai. However, Meetmemo.ai shall generally
+            instructions of MiraiTech. However, MiraiTech shall generally
             enter into a contract with such agents.
           </p>
 
           <p>
             <strong>Opt-In for Sensitive Information:</strong> For sensitive
-            information, Meetmemo.ai may obtain affirmative express consent
+            information, MiraiTech may obtain affirmative express consent
             (opt-in) from individuals prior to disclosure to a third party or
             use for a purpose other than those originally collected or
-            subsequently authorized. Additionally, Meetmemo.ai may treat as
+            subsequently authorized. Additionally, MiraiTech may treat as
             sensitive any personal information received from a third party where
             identified and treated as such.
           </p>
@@ -662,10 +672,10 @@ const page = () => {
             Compliance with Data Privacy Frameworks
           </h2>
           <p>
-            Meetmemo.ai complies with the EU-U.S. Data Privacy Framework
+            Where applicable, we may comply with the EU-U.S. Data Privacy Framework
             (EU-U.S. DPF), the UK Extension to the EU-U.S. DPF, and the
             Swiss-U.S. Data Privacy Framework (Swiss-U.S. DPF) as set forth by
-            the U.S. Department of Commerce. Meetmemo.ai has certified to the
+            the U.S. Department of Commerce. We have certified to the
             U.S. Department of Commerce that it adheres to the EU-U.S. Data
             Privacy Framework Principles (EU-U.S. DPF Principles) and the
             Swiss-U.S. Data Privacy Framework Principles (Swiss-U.S. DPF
@@ -673,12 +683,18 @@ const page = () => {
             privacy policy and the EU-U.S. DPF Principles and/or the Swiss-U.S.
             DPF Principles, the Principles shall govern. To learn more about the
             Data Privacy Framework (DPF) program, and to view our certification,
-            please visit : https://www.dataprivacyframework.gov/.
+            please visit https://www.dataprivacyframework.gov/. As a Belgian
+            company, MiraiTech BV processes personal data in accordance with
+            the GDPR; our lead supervisory authority is the Belgian Data
+            Protection Authority (Gegevensbeschermingsautoriteit / Autorité de
+            protection des données — APD-GBA), and we have appointed a Data
+            Protection Officer (DPO) whom you may contact at
+            dpo@miraitech.com for any data protection matters.
           </p>
 
           <p>
             In compliance with the EU-U.S. DPF, the UK Extension to the EU-U.S.
-            DPF, and the Swiss-U.S. DPF, Meetmemo.ai commits to cooperate and
+            DPF, and the Swiss-U.S. DPF, we commit to cooperate and
             comply respectively with the advice of the panel established by the
             EU data protection authorities (DPAs), the UK Information
             Commissioner's Office (ICO), and the Swiss Federal Data Protection
@@ -688,17 +704,17 @@ const page = () => {
           </p>
 
           <p>
-            Meetmemo.ai acknowledges that it is subject to the investigatory and
+            We acknowledge that we may be subject to the investigatory and
             enforcement powers of the Federal Trade Commission (FTC) regarding
             privacy and data protection matters.
           </p>
 
           <p>
             Under certain conditions, individuals have the right to invoke
-            binding arbitration. Meetmemo.ai is obligated to arbitrate claims
+            binding arbitration. We are obligated to arbitrate claims
             and follow the terms as set forth in Annex I of the DPF Principles,
             provided that an individual has invoked binding arbitration by
-            delivering notice to Meetmemo.ai and following the procedures and
+            delivering notice to us and following the procedures and
             subject to conditions set forth in Annex I of Principles.
           </p>
         </section>
@@ -706,15 +722,21 @@ const page = () => {
         <section className="space-y-2">
           <h2 className="font-semibold text-lg">Data Retention</h2>
           <p>
-            We will delete your Personal Information when it is no longer needed
-            for the purposes for which it was collected, or when you request us
-            to do so. Please note that we may be required by law or other legal
-            obligations to retain some of your Personal Information, even after
-            your request for deletion. However, once those requirements are no
-            longer in place, we will promptly delete your Personal Information
-            in accordance with your request. We are committed to protecting your
-            privacy and ensuring that your personal information is treated with
-            the utmost care and respect.
+            We retain your Personal Information only for as long as necessary
+            for the purposes described in this Privacy Policy or as required by
+            law. In general: (i) account and profile data are retained for the
+            duration of your account and up to 30 days after account closure
+            unless a longer retention is required by law; (ii) marketing and
+            communication data are retained until you unsubscribe or withdraw
+            consent, and then deleted within 30 days; (iii) technical and
+            usage data (e.g. logs) are retained for a maximum of 12 months
+            unless a shorter or longer period is required for security or
+            legal purposes. We will delete your Personal Information when it is
+            no longer needed for the purposes for which it was collected, or
+            when you request us to do so. We may be required by law to retain
+            certain data longer; once those requirements no longer apply, we
+            will delete the information in accordance with your request. For
+            questions about retention, contact dpo@miraitech.com.
           </p>
         </section>
 
@@ -731,7 +753,7 @@ const page = () => {
             will not be liable for any failure to do so. We also encourage you
             to review this Privacy Policy periodically. If you do not understand
             any of the terms or conditions of any of our policies, you may
-            inquire regarding the same via email at security@Meetmemo.ai. Your
+            inquire regarding the same via email at privacy@miraitech.com. Your
             continued use of the Services after any change in this Privacy
             Policy will constitute your acceptance of such change.
           </p>
@@ -741,7 +763,10 @@ const page = () => {
           <h2 className="font-semibold text-lg">Contacting Us</h2>
           <p>
             If you have any concerns or questions about this Privacy Policy,
-            please contact us at security@Meetmemo.ai.
+            please contact us at privacy@miraitech.com. For data protection
+            matters and to exercise your rights, you may also contact our Data
+            Protection Officer at dpo@miraitech.com. MiraiTech BV is
+            established in Belgium.
           </p>
         </section>
       </div>
