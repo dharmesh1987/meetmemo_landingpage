@@ -19,6 +19,9 @@ export default function ItWork() {
             <img
               src="/photo.svg"
               alt="img"
+              width={160}
+              height={120}
+              loading="lazy"
               className="w-40 sm:w-50 rounded-lg shadow-md max-w-full"
             />
 
@@ -27,12 +30,17 @@ export default function ItWork() {
               <img
                 src="/3images.svg"
                 alt="3_images"
+                width={56}
+                height={56}
+                loading="lazy"
                 className="w-12 sm:w-14 rounded-full shadow-sm max-w-full"
               />
               <div className="absolute left-1/2 transform -translate-x-1/2 -top-3 sm:-top-5">
                 <img
                   src="/arrowimg.svg"
                   alt="arrow"
+                  width={32}
+                  height={32}
                   className="w-6 sm:w-8 max-w-full"
                 />
               </div>
@@ -55,7 +63,7 @@ export default function ItWork() {
        
         <div className="bg-[#E2F4E5] p-5 sm:p-6 rounded-2xl shadow-lg border border-[#CDEBCE]">
           <div className="flex items-center mb-4 space-x-3 sm:space-x-4">
-            <img src="/designmeet.svg" alt="designmeet" className="w-14 sm:w-24 rounded-md max-w-full" />
+            <img src="/designmeet.svg" alt="designmeet" width={96} height={96} loading="lazy" className="w-14 sm:w-24 rounded-md max-w-full" />
             <h4 className="text-lg sm:text-xl font-semibold text-[#61A461]">Design Meeting</h4>
           </div>
           <div className="relative mb-4 p-3 bg-white border-b-4 sm:border-b-8 border-r-4 sm:border-r-8 rounded-xl shadow-sm border-[#BFECBF]">
